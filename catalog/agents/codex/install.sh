@@ -14,7 +14,7 @@ npm cache clean --force
 
 # The adapter editors talk to through roke acp (Agent Client Protocol).
 # renovate: datasource=npm depName=@agentclientprotocol/codex-acp
-ACP_ADAPTER_VERSION=2.6.0
+ACP_ADAPTER_VERSION=2.13.0
 "$(dirname "$0")/../install-acp.sh" \
   @agentclientprotocol/codex-acp "$ACP_ADAPTER_VERSION" codex-acp
 
